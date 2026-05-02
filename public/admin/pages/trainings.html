@@ -1,0 +1,64 @@
+<div class="d-flex justify-content-between mb-4">
+    <div class="input-group" style="max-width: 300px;">
+        <span class="input-group-text bg-white"><i class="fas fa-search"></i></span>
+        <input type="text" class="form-control" placeholder="Search trainings...">
+    </div>
+    <button class="btn btn-primary fw-bold" data-bs-toggle="modal" data-bs-target="#addTrainingModal">
+        <i class="fas fa-plus me-2"></i> Schedule Training
+    </button>
+</div>
+
+<div class="table-responsive">
+    <table class="table table-hover align-middle" id="trainings-table">
+        <thead class="table-light">
+            <tr>
+                <th>Topic</th>
+                <th>Trainer</th>
+                <th>Date</th>
+                <th>Duration</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="trainings-table-body">
+            <!-- Dynamically populated -->
+        </tbody>
+    </table>
+</div>
+
+<!-- Add Training Modal -->
+<div class="modal fade" id="addTrainingModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content border-0 shadow">
+            <div class="modal-header bg-primary">
+                <h5 class="modal-title fw-bold text-white">Schedule New Training</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="addTrainingForm">
+                    <div class="mb-3">
+                        <label class="form-label">Topic</label>
+                        <input type="text" class="form-control" id="t_topic" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Trainer Name</label>
+                        <input type="text" class="form-control" id="t_trainer">
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Date</label>
+                            <input type="date" class="form-control" id="t_date" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Duration (hrs)</label>
+                            <input type="number" class="form-control" id="t_duration">
+                        </div>
+                    </div>
+                    <div class="text-end mt-3">
+                        <button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Schedule</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

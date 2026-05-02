@@ -1,0 +1,46 @@
+<nav class="top-navbar">
+    <div class="d-flex align-items-center">
+        <button type="button" id="sidebarCollapse" class="btn btn-light d-md-none me-3">
+            <i class="fas fa-bars"></i>
+        </button>
+        <!-- Optional Search Bar -->
+        <div class="input-group d-none d-md-flex" style="width: 300px;">
+            <span class="input-group-text bg-light border-0"><i class="fas fa-search"></i></span>
+            <input type="text" class="form-control bg-light border-0" placeholder="Search...">
+        </div>
+    </div>
+    
+    <div class="d-flex align-items-center">
+        <!-- Notifications -->
+        <div class="dropdown me-4">
+            <a href="#" class="text-secondary position-relative dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fas fa-bell fs-5"></i>
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 0.6rem;">
+                    3
+                </span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow border-0 mt-2">
+                <li><h6 class="dropdown-header">Notifications</h6></li>
+                <li><a class="dropdown-item" href="#">New application received</a></li>
+                <li><a class="dropdown-item" href="#">TechNova drive starts tomorrow</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item text-center small text-primary" href="#">View all</a></li>
+            </ul>
+        </div>
+        
+        <!-- User Profile -->
+        <div class="dropdown">
+            <a href="#" class="d-flex align-items-center text-decoration-none dropdown-toggle text-dark" data-bs-toggle="dropdown" aria-expanded="false">
+                <div class="user-profile me-2">
+                    <img src="https://ui-avatars.com/api/?name=Student&background=1e3a8a&color=fff" alt="User">
+                </div>
+                <span class="d-none d-md-inline fw-semibold" id="user-name-display">Student</span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow border-0 mt-2">
+                <li><a class="dropdown-item" href="#" onclick="navigateTo('profile', event)"><i class="fas fa-user fa-sm me-2 text-muted"></i> Profile</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item text-danger" href="#" onclick="logout()"><i class="fas fa-sign-out-alt fa-sm me-2"></i> Logout</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>

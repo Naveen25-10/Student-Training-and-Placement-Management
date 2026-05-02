@@ -1,0 +1,45 @@
+<div class="container-fluid p-0">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h2 class="fw-bold">Settings</h2>
+            <p class="text-muted">Manage system preferences and security</p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-8 mx-auto">
+            <div class="card shadow-sm border-0 glass-card">
+                <div class="card-body p-4">
+                    <h5 class="mb-4">Account Security</h5>
+                    <form id="changeAdminPasswordForm">
+                        <div class="mb-3">
+                            <label class="form-label">Current Password</label>
+                            <input type="password" class="form-control" id="admin_current_password" placeholder="Enter current password" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">New Password</label>
+                            <input type="password" class="form-control" id="admin_new_password" placeholder="Enter new password" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label">Confirm New Password</label>
+                            <input type="password" class="form-control" id="admin_confirm_new_password" placeholder="Confirm new password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Update Password</button>
+                    </form>
+                    
+                    <hr class="my-4">
+                    
+                    <h5 class="mb-4">System Preferences</h5>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input" type="checkbox" id="sysNotif" checked>
+                        <label class="form-check-label" for="sysNotif">Enable Desktop Notifications for new applications</label>
+                    </div>
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" id="maintenanceMode">
+                        <label class="form-check-label" for="maintenanceMode">Enable Maintenance Mode (locks out students)</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

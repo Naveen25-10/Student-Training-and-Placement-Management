@@ -1,0 +1,66 @@
+<div class="d-flex justify-content-between mb-4">
+    <div class="input-group" style="max-width: 300px;">
+        <span class="input-group-text bg-white"><i class="fas fa-search"></i></span>
+        <input type="text" class="form-control" placeholder="Search applications...">
+    </div>
+    <div class="dropdown">
+        <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+            Filter by Status
+        </button>
+        <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">All</a></li>
+            <li><a class="dropdown-item" href="#">Offered</a></li>
+            <li><a class="dropdown-item" href="#">Shortlisted</a></li>
+            <li><a class="dropdown-item" href="#">Applied</a></li>
+            <li><a class="dropdown-item" href="#">Rejected</a></li>
+        </ul>
+    </div>
+</div>
+
+<div class="table-responsive">
+    <table class="table table-hover align-middle" id="apps-table">
+        <thead class="table-light">
+            <tr>
+                <th>Student</th>
+                <th>Company</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Applied On</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="apps-table-body">
+            <!-- Dynamically populated -->
+        </tbody>
+    </table>
+</div>
+
+<!-- Edit Application Status Modal -->
+<div class="modal fade" id="editAppModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content border-0 shadow">
+            <div class="modal-header bg-warning">
+                <h5 class="modal-title fw-bold text-white">Update Application Status</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="editAppForm">
+                    <input type="hidden" id="edit_a_id">
+                    <div class="mb-3">
+                        <label class="form-label">Status</label>
+                        <select class="form-select" id="edit_a_status" required>
+                            <option value="Applied">Applied</option>
+                            <option value="Shortlisted">Shortlisted</option>
+                            <option value="Offered">Offered</option>
+                            <option value="Rejected">Rejected</option>
+                        </select>
+                    </div>
+                    <div class="text-end mt-3">
+                        <button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button>
+                        <button type="submit" class="btn btn-warning text-white">Update Status</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

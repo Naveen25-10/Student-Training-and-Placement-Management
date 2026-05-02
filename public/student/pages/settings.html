@@ -1,0 +1,45 @@
+<div class="container-fluid p-0">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h2 class="fw-bold">Settings</h2>
+            <p class="text-muted">Manage your account preferences</p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-8 mx-auto">
+            <div class="card shadow-sm border-0 glass-card">
+                <div class="card-body p-4">
+                    <h5 class="mb-4">Account Security</h5>
+                    <form id="changePasswordForm">
+                        <div class="mb-3">
+                            <label class="form-label">Current Password</label>
+                            <input type="password" class="form-control" id="current_password" placeholder="Enter current password" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">New Password</label>
+                            <input type="password" class="form-control" id="new_password" placeholder="Enter new password" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label">Confirm New Password</label>
+                            <input type="password" class="form-control" id="confirm_new_password" placeholder="Confirm new password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Update Password</button>
+                    </form>
+                    
+                    <hr class="my-4">
+                    
+                    <h5 class="mb-4">Notifications</h5>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input" type="checkbox" id="emailNotif" checked>
+                        <label class="form-check-label" for="emailNotif">Receive Email Notifications for new drives</label>
+                    </div>
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" id="appNotif" checked>
+                        <label class="form-check-label" for="appNotif">Receive Email Notifications for application status updates</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

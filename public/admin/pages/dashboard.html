@@ -1,0 +1,67 @@
+<!-- Dashboard Stats -->
+<div class="row g-4 mb-4">
+    <div class="col-12 col-sm-6 col-xl-3">
+        <div class="card stat-card h-100 p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h6 class="text-muted mb-2">Total Students</h6>
+                    <h3 class="fw-bold mb-0" id="count-students">0</h3>
+                </div>
+                <i class="fas fa-users stat-icon"></i>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3">
+        <div class="card stat-card h-100 p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h6 class="text-muted mb-2">Total Drives</h6>
+                    <h3 class="fw-bold mb-0" id="count-drives">0</h3>
+                </div>
+                <i class="fas fa-briefcase stat-icon text-success"></i>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3">
+        <div class="card stat-card h-100 p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h6 class="text-muted mb-2">Total Applications</h6>
+                    <h3 class="fw-bold mb-0" id="count-apps">0</h3>
+                </div>
+                <i class="fas fa-file-alt stat-icon text-warning"></i>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3">
+        <div class="card stat-card h-100 p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h6 class="text-muted mb-2">Placed Students</h6>
+                    <h3 class="fw-bold mb-0" id="count-placed">0</h3>
+                </div>
+                <i class="fas fa-trophy stat-icon text-info"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Charts -->
+<div class="row g-4">
+    <div class="col-12 col-lg-8">
+        <div class="card h-100 p-4">
+            <h5 class="fw-bold mb-4">Placement Trends (Last 6 Months)</h5>
+            <div style="height: 300px;">
+                <canvas id="placementBarChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-lg-4">
+        <div class="card h-100 p-4">
+            <h5 class="fw-bold mb-4">Placements by Department</h5>
+            <div style="height: 300px;">
+                <canvas id="departmentPieChart"></canvas>
+            </div>
+        </div>
+    </div>
+</div>

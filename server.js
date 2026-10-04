@@ -17,6 +17,11 @@ app.use(express.json());
 app.use(express.static(path.join(__dirname, 'public')));
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
+// Default Route Redirect
+app.get('/', (req, res) => {
+    res.redirect('/login.html');
+});
+
 // File Upload Config
 const storage = multer.diskStorage({
     destination: (req, file, cb) => cb(null, 'uploads/'),
@@ -69,8 +74,13 @@ app.post('/api/trainings', verifyToken, isAdmin, placementController.createTrain
 app.put('/api/trainings/:id', verifyToken, isAdmin, placementController.updateTraining);
 app.delete('/api/trainings/:id', verifyToken, isAdmin, placementController.deleteTraining);
 
-// Start Server
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
-});
+// Start Server (Ignored by Vercel, used for local development)
+if (process.env.NODE_ENV !== 'production') {
+    const PORT = process.env.PORT || 3000;
+    app.listen(PORT, () => {
+      console.log(`Server is running on port ${PORT}`);
+    });
+}
+
+// Export for Vercel serverless function
+module.exports = app;

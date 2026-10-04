@@ -72,7 +72,8 @@ exports.getAllApplications = async (req, res) => {
 
 exports.applyForJob = async (req, res) => {
   try {
-    const { student_id, job_id } = req.body;
+    const { job_id } = req.body;
+    const student_id = req.user ? req.user.id : req.body.student_id;
     
     // Check if student exists
     const student = await db.query('SELECT * FROM students WHERE id = $1', [student_id]);
